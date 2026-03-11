@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?><testrun name="GestorSuscripcionesTest" project="edu.examenEDFinalAct2" tests="13" started="13" failures="3" errors="0" ignored="0">
+  <testsuite name="controladores.GestorSuscripcionesTest" time="0.11" displayname="GestorSuscripcionesTest" uniqueid="[engine:junit-jupiter]/[class:controladores.GestorSuscripcionesTest]">
+    <testcase name="testCambiarPlanConSaldoPendiente" classname="controladores.GestorSuscripcionesTest" time="0.061" displayname="testCambiarPlanConSaldoPendiente()" uniqueid="[engine:junit-jupiter]/[class:controladores.GestorSuscripcionesTest]/[method:testCambiarPlanConSaldoPendiente()]">
+      <failure>
+        <expected>false</expected>
+        <actual>true</actual>
+                        org.opentest4j.AssertionFailedError: expected: &lt;false&gt; but was: &lt;true&gt;&#13;
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)&#13;
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)&#13;
+	at org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)&#13;
+	at org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)&#13;
+	at org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:31)&#13;
+	at org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:231)&#13;
+	at controladores.GestorSuscripcionesTest.testCambiarPlanConSaldoPendiente(GestorSuscripcionesTest.java:90)&#13;
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)&#13;
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)&#13;
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)&#13;
+&#13;
+
+      
+      
+      </failure>
+    </testcase>
+    <testcase name="testCalcularCostoPromo" classname="controladores.GestorSuscripcionesTest" time="0.005" displayname="testCalcularCostoPromo()" uniqueid="[engine:junit-jupiter]/[class:controladores.GestorSuscripcionesTest]/[method:testCalcularCostoPromo()]">
+      <failure>
+        <expected>0.0</expected>
+        <actual>-10.0</actual>
+                        org.opentest4j.AssertionFailedError: expected: &lt;0.0&gt; but was: &lt;-10.0&gt;&#13;
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)&#13;
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)&#13;
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)&#13;
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:70)&#13;
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:65)&#13;
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:889)&#13;
+	at controladores.GestorSuscripcionesTest.testCalcularCostoPromo(GestorSuscripcionesTest.java:54)&#13;
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)&#13;
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)&#13;
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)&#13;
+&#13;
+
+      
+      
+      </failure>
+    </testcase>
+    <testcase name="testVerEstrenoPremium" classname="controladores.GestorSuscripcionesTest" time="0.001" displayname="testVerEstrenoPremium()" uniqueid="[engine:junit-jupiter]/[class:controladores.GestorSuscripcionesTest]/[method:testVerEstrenoPremium()]"/>
+    <testcase name="testVerEstrenoBasicoMenos30Dias" classname="controladores.GestorSuscripcionesTest" time="0.001" displayname="testVerEstrenoBasicoMenos30Dias()" uniqueid="[engine:junit-jupiter]/[class:controladores.GestorSuscripcionesTest]/[method:testVerEstrenoBasicoMenos30Dias()]"/>
+    <testcase name="testCalcularCostoPremiumSimple" classname="controladores.GestorSuscripcionesTest" time="0.003" displayname="testCalcularCostoPremiumSimple()" uniqueid="[engine:junit-jupiter]/[class:controladores.GestorSuscripcionesTest]/[method:testCalcularCostoPremiumSimple()]"/>
+    <testcase name="testUpgradeBasicoAPremium" classname="controladores.GestorSuscripcionesTest" time="0.013" displayname="testUpgradeBasicoAPremium()" uniqueid="[engine:junit-jupiter]/[class:controladores.GestorSuscripcionesTest]/[method:testUpgradeBasicoAPremium()]"/>
+    <testcase name="testCalcularCostoAnualPromo" classname="controladores.GestorSuscripcionesTest" time="0.003" displayname="testCalcularCostoAnualPromo()" uniqueid="[engine:junit-jupiter]/[class:controladores.GestorSuscripcionesTest]/[method:testCalcularCostoAnualPromo()]"/>
+    <testcase name="testVerEstrenoBasico30Dias" classname="controladores.GestorSuscripcionesTest" time="0.007" displayname="testVerEstrenoBasico30Dias()" uniqueid="[engine:junit-jupiter]/[class:controladores.GestorSuscripcionesTest]/[method:testVerEstrenoBasico30Dias()]"/>
+    <testcase name="testCalcularCostoBasicoSimple" classname="controladores.GestorSuscripcionesTest" time="0.001" displayname="testCalcularCostoBasicoSimple()" uniqueid="[engine:junit-jupiter]/[class:controladores.GestorSuscripcionesTest]/[method:testCalcularCostoBasicoSimple()]"/>
+    <testcase name="testDowngradePremiumABasico" classname="controladores.GestorSuscripcionesTest" time="0.003" displayname="testDowngradePremiumABasico()" uniqueid="[engine:junit-jupiter]/[class:controladores.GestorSuscripcionesTest]/[method:testDowngradePremiumABasico()]">
+      <failure>
+        <expected>false</expected>
+        <actual>true</actual>
+                        org.opentest4j.AssertionFailedError: expected: &lt;false&gt; but was: &lt;true&gt;&#13;
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)&#13;
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)&#13;
+	at org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)&#13;
+	at org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)&#13;
+	at org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:31)&#13;
+	at org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:231)&#13;
+	at controladores.GestorSuscripcionesTest.testDowngradePremiumABasico(GestorSuscripcionesTest.java:103)&#13;
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)&#13;
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)&#13;
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)&#13;
+&#13;
+
+      
+      
+      </failure>
+    </testcase>
+    <testcase name="testCalcularCostoBasicoAnual" classname="controladores.GestorSuscripcionesTest" time="0.002" displayname="testCalcularCostoBasicoAnual()" uniqueid="[engine:junit-jupiter]/[class:controladores.GestorSuscripcionesTest]/[method:testCalcularCostoBasicoAnual()]"/>
+    <testcase name="testCalcularCostoPremiumAnual" classname="controladores.GestorSuscripcionesTest" time="0.001" displayname="testCalcularCostoPremiumAnual()" uniqueid="[engine:junit-jupiter]/[class:controladores.GestorSuscripcionesTest]/[method:testCalcularCostoPremiumAnual()]"/>
+    <testcase name="testCambioMismoPlan" classname="controladores.GestorSuscripcionesTest" time="0.0" displayname="testCambioMismoPlan()" uniqueid="[engine:junit-jupiter]/[class:controladores.GestorSuscripcionesTest]/[method:testCambioMismoPlan()]"/>
+  </testsuite>
+</testrun>
