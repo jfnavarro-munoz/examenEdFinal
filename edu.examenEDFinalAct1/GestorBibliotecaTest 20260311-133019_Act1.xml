@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?><testrun name="GestorBibliotecaTest" project="edu.examenEDFinalAct1" tests="10" started="10" failures="1" errors="0" ignored="0">
+  <testsuite name="controladores.GestorBibliotecaTest" time="0.067" displayname="GestorBibliotecaTest" uniqueid="[engine:junit-jupiter]/[class:controladores.GestorBibliotecaTest]">
+    <testcase name="testDevolverLoteBonificacion" classname="controladores.GestorBibliotecaTest" time="0.035" displayname="testDevolverLoteBonificacion()" uniqueid="[engine:junit-jupiter]/[class:controladores.GestorBibliotecaTest]/[method:testDevolverLoteBonificacion()]"/>
+    <testcase name="testDevolverLibroPenalizacion" classname="controladores.GestorBibliotecaTest" time="0.005" displayname="testDevolverLibroPenalizacion()" uniqueid="[engine:junit-jupiter]/[class:controladores.GestorBibliotecaTest]/[method:testDevolverLibroPenalizacion()]"/>
+    <testcase name="testDevolverLote" classname="controladores.GestorBibliotecaTest" time="0.001" displayname="testDevolverLote()" uniqueid="[engine:junit-jupiter]/[class:controladores.GestorBibliotecaTest]/[method:testDevolverLote()]"/>
+    <testcase name="testDevolverNull" classname="controladores.GestorBibliotecaTest" time="0.001" displayname="testDevolverNull()" uniqueid="[engine:junit-jupiter]/[class:controladores.GestorBibliotecaTest]/[method:testDevolverNull()]"/>
+    <testcase name="testDevolverLibroSinRetraso" classname="controladores.GestorBibliotecaTest" time="0.001" displayname="testDevolverLibroSinRetraso()" uniqueid="[engine:junit-jupiter]/[class:controladores.GestorBibliotecaTest]/[method:testDevolverLibroSinRetraso()]"/>
+    <testcase name="testPrestarLibroConStock" classname="controladores.GestorBibliotecaTest" time="0.001" displayname="testPrestarLibroConStock()" uniqueid="[engine:junit-jupiter]/[class:controladores.GestorBibliotecaTest]/[method:testPrestarLibroConStock()]"/>
+    <testcase name="testDevolverLibroSocio" classname="controladores.GestorBibliotecaTest" time="0.011" displayname="testDevolverLibroSocio()" uniqueid="[engine:junit-jupiter]/[class:controladores.GestorBibliotecaTest]/[method:testDevolverLibroSocio()]">
+      <failure>
+        <expected>2.2</expected>
+        <actual>2.0</actual>
+        org.opentest4j.AssertionFailedError: expected: &lt;2.2&gt; but was: &lt;2.0&gt;&#13;
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)&#13;
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)&#13;
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)&#13;
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:86)&#13;
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:81)&#13;
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1014)&#13;
+	at controladores.GestorBibliotecaTest.testDevolverLibroSocio(GestorBibliotecaTest.java:62)&#13;
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)&#13;
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)&#13;
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)&#13;
+&#13;
+
+      </failure>
+    </testcase>
+    <testcase name="testDevolverVacio" classname="controladores.GestorBibliotecaTest" time="0.001" displayname="testDevolverVacio()" uniqueid="[engine:junit-jupiter]/[class:controladores.GestorBibliotecaTest]/[method:testDevolverVacio()]"/>
+    <testcase name="testDevolverLibroRetraso" classname="controladores.GestorBibliotecaTest" time="0.001" displayname="testDevolverLibroRetraso()" uniqueid="[engine:junit-jupiter]/[class:controladores.GestorBibliotecaTest]/[method:testDevolverLibroRetraso()]"/>
+    <testcase name="testPrestarLibroSinStock" classname="controladores.GestorBibliotecaTest" time="0.002" displayname="testPrestarLibroSinStock()" uniqueid="[engine:junit-jupiter]/[class:controladores.GestorBibliotecaTest]/[method:testPrestarLibroSinStock()]"/>
+  </testsuite>
+</testrun>
